@@ -4,11 +4,11 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "typescript": "^6",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
@@ -16,7 +16,7 @@
     "@furtherland/common": "workspace:^",
     "@mui/material": "^9.6.0",
     "@mui/system": "^9.6.0",
-    "@mui/x-charts": "^9.18.1",
+    "@mui/x-charts": "^9.19.0",
     "jotai": "^3.1.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
