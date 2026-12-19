@@ -12,8 +12,8 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "typescript": "^6",
-    "vite": "^8.4.2"
+    "vite": "^8.4.4"
   }
 }
