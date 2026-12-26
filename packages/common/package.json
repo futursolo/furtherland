@@ -6,14 +6,14 @@
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "jotai": "^3.1.0",
+    "jotai": "^3.1.1",
     "react": "^19.3.1",
     "usehooks-ts": "^3.1.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "@types/react": "^19.3.4",
     "typescript": "^6",
-    "vite": "^8.4.4"
+    "vite": "^8.4.5"
   }
 }
